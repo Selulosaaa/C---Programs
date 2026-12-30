@@ -17,7 +17,7 @@ int main () {
     std::cout << "1. Pertambahan" << std::endl;
     std::cout << "2. pengurangan" << std::endl;
     std::cout << "3. perkalian" << std::endl;
-    std::cout << "4. pembagian" << std::endl;
+    std::cout << "4. pembagian" << std::endl; 
 
     std::cout << "input operasi(1/2/3/4)";
     std::cin >> operasi;
